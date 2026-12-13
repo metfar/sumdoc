@@ -5,9 +5,21 @@ MANIFEST.in
 README.md
 SUMFORMULAE.md
 SUMTAB.md
+SUMWELD.md
 pyproject.toml
 setup.cfg
 setup.py
+examples/sumweld/LICENSE
+examples/sumweld/ORIGINAL_PYPROJECT.toml
+examples/sumweld/ORIGINAL_README.md
+examples/sumweld/ORIGINAL_TESTS.txt
+examples/sumweld/code/a.py
+examples/sumweld/code/b.py
+examples/sumweld/code/c.py
+examples/sumweld/song/french.txt
+examples/sumweld/song/phonetics.txt
+examples/sumweld/song/spanish.txt
+examples/sumweld/song/visor_rich_original.py
 src/sumdoc/__init__.py
 src/sumdoc/__main__.py
 src/sumdoc/ansi.py
@@ -27,6 +39,10 @@ src/sumdoc.egg-info/requires.txt
 src/sumdoc.egg-info/top_level.txt
 src/sumdoc/styles/dark.css
 src/sumdoc/styles/default.css
+src/sumdoc/sumweld/__init__.py
+src/sumdoc/sumweld/__main__.py
+src/sumdoc/sumweld/app.py
+src/sumdoc/sumweld/table.py
 src/sumdoc/tools/__init__.py
 src/sumdoc/tools/ansiview.py
 src/sumdoc/tools/clipboard_tools.py
@@ -48,6 +64,7 @@ src/sumdoc/tools/tableconvert.py
 src/sumdoc/tools/tablequery.py
 src/sumdoc/tools/text2image.py
 src/sumdoc/tools/visualtext.py
+src/sumdoc/tools/weld.py
 tests/test_cli.py
 tests/test_clipboard.py
 tests/test_converters.py
@@ -66,3 +83,5 @@ tests/test_sumx_interchange.py
 tests/test_tablequery.py
 tests/test_text2image.py
 tests/test_visualtext.py
+tests/test_weld.py
+tests/test_weld_integration.py

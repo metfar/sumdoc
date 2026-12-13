@@ -44,6 +44,7 @@ sumFormulae = sumdoc.cli:entry_point
 sumdoc = sumdoc.cli:entry_point
 sumformulae = sumdoc.cli:entry_point
 sumtabquery = sumdoc.cli:entry_point
+sumweld = sumdoc.cli:entry_point
 tableconv = sumdoc.cli:entry_point
 tableconvert = sumdoc.cli:entry_point
 tablequery = sumdoc.cli:entry_point

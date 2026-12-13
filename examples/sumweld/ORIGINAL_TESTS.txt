@@ -1,0 +1,15 @@
+test_alignment (test_weld.WeldTests.test_alignment) ... ok
+test_cell_edit_undo_and_save (test_weld.WeldTests.test_cell_edit_undo_and_save) ... ok
+test_disk_snapshot_and_external_change (test_weld.WeldTests.test_disk_snapshot_and_external_change) ... ok
+test_merge (test_weld.WeldTests.test_merge) ... ok
+test_more_columns_and_narrow_screen (test_weld.WeldTests.test_more_columns_and_narrow_screen) ... ok
+test_parallel_wrap_and_mouse (test_weld.WeldTests.test_parallel_wrap_and_mouse) ... ok
+test_switch_views_and_theme (test_weld.WeldTests.test_switch_views_and_theme) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.017s
+
+OK
+
+Additional headless integration: full MenuDesktop render, mouse click/wheel via Application.dispatch, F4 both directions: PASS.
+Physical terminal and Pygame window: NOT TESTED.

@@ -6,3 +6,5 @@ include SUMTAB.md
 include SUMFORMULAE.md
 recursive-include src/sumdoc/styles *.css
 recursive-include tests *.py
+include SUMWELD.md
+recursive-include examples/sumweld *

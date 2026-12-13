@@ -5,9 +5,11 @@ markdownify>=0.11
 WeasyPrint>=60
 
 [all]
+sumdiff>=0.2.10
+sumgui>=0.2.0a33
 matplotlib>=3.7
 sympy>=1.12
-sumtui>=0.8.0a29
+sumtui>=0.8.0a34
 Pillow>=10
 pypdfium2>=4.0
 pdfminer.six>=20221105
@@ -56,3 +58,14 @@ rich>=13
 [table]
 pandas>=2
 pyarrow>=14
+
+[weld]
+sumdiff>=0.2.10
+sumtui>=0.8.0a34
+rich>=13
+
+[weld-gui]
+sumdiff>=0.2.10
+sumtui>=0.8.0a34
+rich>=13
+sumgui>=0.2.0a33

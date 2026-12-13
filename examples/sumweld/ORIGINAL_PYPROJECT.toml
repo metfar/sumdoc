@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+[project]
+name = "sumweld"
+version = "0.1.0a1"
+description = "SUM multi-document editor, comparison and parallel reading"
+readme = "README.md"
+requires-python = ">=3.8"
+license = {text = "GPL-2.0-or-later"}
+authors = [{name="William Martinez Bas",email="metfar@gmail.com"}]
+dependencies = ["sumdiff>=0.2.10", "sumtui>=0.8.0a34", "sumui>=0.1.0a22"]
+[project.optional-dependencies]
+gui = ["sumgui>=0.2.0a33"]
+[project.scripts]
+sumweld = "sumweld.__main__:main"
+[tool.setuptools.packages.find]
+where = ["src"]

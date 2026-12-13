@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "sumdoc"
-version = "0.3.2.9"
+version = "0.3.2.10"
 description = "Small Unix-style document conversion tools in one multicall command."
 readme = "README.md"
 requires-python = ">=3.10"
@@ -34,6 +34,7 @@ dependencies = ["sumui>=0.1.0a22",
 
 [project.scripts]
 sumdoc = "sumdoc.cli:entry_point"
+sumweld = "sumdoc.cli:entry_point"
 sumformulae = "sumdoc.cli:entry_point"
 sumFormulae = "sumdoc.cli:entry_point"
 
@@ -91,6 +92,17 @@ sumtabquery = "sumdoc.cli:entry_point"
 stq = "sumdoc.cli:entry_point"
 
 [project.optional-dependencies]
+weld = [
+    "sumdiff>=0.2.10",
+    "sumtui>=0.8.0a34",
+    "rich>=13",
+]
+weld-gui = [
+    "sumdiff>=0.2.10",
+    "sumtui>=0.8.0a34",
+    "rich>=13",
+    "sumgui>=0.2.0a33",
+]
 help = [
     "sumtui>=0.8.0a29",
 ]
@@ -125,9 +137,11 @@ ocr = [
     "tabulate>=0.9",
 ]
 all = [
+    "sumdiff>=0.2.10",
+    "sumgui>=0.2.0a33",
     "matplotlib>=3.7",
     "sympy>=1.12",
-    "sumtui>=0.8.0a29",
+    "sumtui>=0.8.0a34",
     "Pillow>=10",
     "pypdfium2>=4.0",
     "pdfminer.six>=20221105",

@@ -1,6 +1,6 @@
 Metadata-Version: 2.4
 Name: sumdoc
-Version: 0.3.2.9
+Version: 0.3.2.10
 Summary: Small Unix-style document conversion tools in one multicall command.
 Author-email: William Martinez Bas <metfar@gmail.com>
 License-Expression: GPL-2.0-or-later
@@ -23,6 +23,15 @@ Requires-Dist: sumcore>=0.1.0a22
 Requires-Dist: Markdown>=3.5
 Requires-Dist: markdownify>=0.11
 Requires-Dist: WeasyPrint>=60
+Provides-Extra: weld
+Requires-Dist: sumdiff>=0.2.10; extra == "weld"
+Requires-Dist: sumtui>=0.8.0a34; extra == "weld"
+Requires-Dist: rich>=13; extra == "weld"
+Provides-Extra: weld-gui
+Requires-Dist: sumdiff>=0.2.10; extra == "weld-gui"
+Requires-Dist: sumtui>=0.8.0a34; extra == "weld-gui"
+Requires-Dist: rich>=13; extra == "weld-gui"
+Requires-Dist: sumgui>=0.2.0a33; extra == "weld-gui"
 Provides-Extra: help
 Requires-Dist: sumtui>=0.8.0a29; extra == "help"
 Provides-Extra: image
@@ -48,9 +57,11 @@ Requires-Dist: pytesseract>=0.3.10; extra == "ocr"
 Requires-Dist: img2table>=1.2; extra == "ocr"
 Requires-Dist: tabulate>=0.9; extra == "ocr"
 Provides-Extra: all
+Requires-Dist: sumdiff>=0.2.10; extra == "all"
+Requires-Dist: sumgui>=0.2.0a33; extra == "all"
 Requires-Dist: matplotlib>=3.7; extra == "all"
 Requires-Dist: sympy>=1.12; extra == "all"
-Requires-Dist: sumtui>=0.8.0a29; extra == "all"
+Requires-Dist: sumtui>=0.8.0a34; extra == "all"
 Requires-Dist: Pillow>=10; extra == "all"
 Requires-Dist: pypdfium2>=4.0; extra == "all"
 Requires-Dist: pdfminer.six>=20221105; extra == "all"
@@ -67,13 +78,25 @@ Requires-Dist: build>=1.2; extra == "dev"
 Requires-Dist: pytest>=8; extra == "dev"
 Dynamic: license-file
 
-# SumDoc 0.3.2.9
+# SumDoc 0.3.2.10
 
 SumDoc is a collection of small document-conversion tools joined into one Unix-style multicall program.
 
 A single executable can behave as `image2text`, `image2ansi`, `image2braille`, `text2image`, `png2webp`, `webp2png`, `pdf2png`, `pdf2txt`, `png2text`, `clipinfo`, `clipbesttype`, `clip2md`, `clip2png`, `clip2rtf`, `md2html`, `html2md`, `md2pdf`, or `tableconvert` / `tablequery`, depending on the name used to invoke it. The design follows the same practical idea used by multicall programs such as BusyBox: one maintained core, many simple command names.
 
 No useful program should disappear on a beach of scattered grains. SumDoc ties those grains together so that the tools can be installed, documented, tested, shared, and improved as one project.
+
+## Parallel document editing (0.3.2.10)
+
+`sumweld` 0.1.0a1 is now part of SumDoc (`sumdoc.sumweld`). The optional interactive editor supports parallel reading, reference-based comparison, cell editing, difference transfer and explicit saves in SUM TUI/GUI. Install `sumdoc[weld]` or `sumdoc[weld-gui]` using the consolidated SUM dependencies.
+
+```sh
+sumdoc sumweld file-a.txt file-b.txt
+sumweld --compare a.py b.py c.py
+sumweld --gui file-a.txt file-b.txt
+```
+
+See [SUMWELD.md](SUMWELD.md) for migration, controls, dependencies and verification limits.
 
 ## Mathematical formulae (0.3.2.9)
 

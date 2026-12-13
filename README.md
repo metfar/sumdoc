@@ -1,10 +1,22 @@
-# SumDoc 0.3.2.9
+# SumDoc 0.3.2.10
 
 SumDoc is a collection of small document-conversion tools joined into one Unix-style multicall program.
 
 A single executable can behave as `image2text`, `image2ansi`, `image2braille`, `text2image`, `png2webp`, `webp2png`, `pdf2png`, `pdf2txt`, `png2text`, `clipinfo`, `clipbesttype`, `clip2md`, `clip2png`, `clip2rtf`, `md2html`, `html2md`, `md2pdf`, or `tableconvert` / `tablequery`, depending on the name used to invoke it. The design follows the same practical idea used by multicall programs such as BusyBox: one maintained core, many simple command names.
 
 No useful program should disappear on a beach of scattered grains. SumDoc ties those grains together so that the tools can be installed, documented, tested, shared, and improved as one project.
+
+## Parallel document editing (0.3.2.10)
+
+`sumweld` 0.1.0a1 is now part of SumDoc (`sumdoc.sumweld`). The optional interactive editor supports parallel reading, reference-based comparison, cell editing, difference transfer and explicit saves in SUM TUI/GUI. Install `sumdoc[weld]` or `sumdoc[weld-gui]` using the consolidated SUM dependencies.
+
+```sh
+sumdoc sumweld file-a.txt file-b.txt
+sumweld --compare a.py b.py c.py
+sumweld --gui file-a.txt file-b.txt
+```
+
+See [SUMWELD.md](SUMWELD.md) for migration, controls, dependencies and verification limits.
 
 ## Mathematical formulae (0.3.2.9)
 

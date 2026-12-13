@@ -46,6 +46,11 @@ class ToolSpec:
 
 TOOLS = (
     ToolSpec(
+        "sumweld",
+        "sumdoc.tools.weld",
+        "Compare, align, edit and unite parallel text documents in the SUM TUI or GUI.",
+    ),
+    ToolSpec(
         "sumformulae",
         "sumdoc.tools.formulae",
         "Render and convert mathematical formulae (Unicode, ASCII, Braille, LaTeX, StarMath, MathML).",

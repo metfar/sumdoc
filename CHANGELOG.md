@@ -1,3 +1,12 @@
+## 0.3.2.10 — sumweld (2026-12-12)
+
+- Se incorpora sumweld 0.1.0a1 bajo `sumdoc.sumweld` sin modificar el motor de edición ni la vista tabular.
+- Lanzador multicall `sumweld`, adaptador `sumdoc.tools.weld`, y ejecución `python -m sumdoc.sumweld`.
+- Extras `weld` y `weld-gui`; `all` incluye ambos. No se agregan dependencias obligatorias.
+- Se conservan ejemplos, documentación, licencia y resultados históricos del prototipo, y se migran sus siete pruebas.
+- Los guardados siguen siendo explícitos, con protección frente a cambios externos; se rechazan opciones globales de salida y `--force` en esta herramienta.
+- No se implementa un nuevo modo CLI no interactivo; se conserva la interfaz TUI/GUI original.
+
 ## 0.3.2.9 — sumFormulae (2026-12-12)
 
 - Se incorpora el motor sumFormulae v0.5 en `sumdoc.sumFormulae` y se registra como herramienta multicall `sumformulae` / `sumFormulae`.
