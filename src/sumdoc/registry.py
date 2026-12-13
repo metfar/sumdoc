@@ -46,6 +46,12 @@ class ToolSpec:
 
 TOOLS = (
     ToolSpec(
+        "sumformulae",
+        "sumdoc.tools.formulae",
+        "Render and convert mathematical formulae (Unicode, ASCII, Braille, LaTeX, StarMath, MathML).",
+        aliases=("sumFormulae",),
+    ),
+    ToolSpec(
         "help",
         "sumdoc.tools.helpview",
         "Explore Markdown, .helpdb, or Markdown directories with the SUM HelpBrowser.",

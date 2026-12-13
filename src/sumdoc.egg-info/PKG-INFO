@@ -1,6 +1,6 @@
 Metadata-Version: 2.4
 Name: sumdoc
-Version: 0.3.2.8
+Version: 0.3.2.9
 Summary: Small Unix-style document conversion tools in one multicall command.
 Author-email: William Martinez Bas <metfar@gmail.com>
 License-Expression: GPL-2.0-or-later
@@ -27,6 +27,11 @@ Provides-Extra: help
 Requires-Dist: sumtui>=0.8.0a29; extra == "help"
 Provides-Extra: image
 Requires-Dist: Pillow>=10; extra == "image"
+Provides-Extra: formulae
+Requires-Dist: matplotlib>=3.7; extra == "formulae"
+Requires-Dist: Pillow>=10; extra == "formulae"
+Provides-Extra: formulae-symbolic
+Requires-Dist: sympy>=1.12; extra == "formulae-symbolic"
 Provides-Extra: pdf
 Requires-Dist: pypdfium2>=4.0; extra == "pdf"
 Requires-Dist: pdfminer.six>=20221105; extra == "pdf"
@@ -43,6 +48,8 @@ Requires-Dist: pytesseract>=0.3.10; extra == "ocr"
 Requires-Dist: img2table>=1.2; extra == "ocr"
 Requires-Dist: tabulate>=0.9; extra == "ocr"
 Provides-Extra: all
+Requires-Dist: matplotlib>=3.7; extra == "all"
+Requires-Dist: sympy>=1.12; extra == "all"
 Requires-Dist: sumtui>=0.8.0a29; extra == "all"
 Requires-Dist: Pillow>=10; extra == "all"
 Requires-Dist: pypdfium2>=4.0; extra == "all"
@@ -60,13 +67,25 @@ Requires-Dist: build>=1.2; extra == "dev"
 Requires-Dist: pytest>=8; extra == "dev"
 Dynamic: license-file
 
-# SumDoc 0.3.2.8
+# SumDoc 0.3.2.9
 
 SumDoc is a collection of small document-conversion tools joined into one Unix-style multicall program.
 
 A single executable can behave as `image2text`, `image2ansi`, `image2braille`, `text2image`, `png2webp`, `webp2png`, `pdf2png`, `pdf2txt`, `png2text`, `clipinfo`, `clipbesttype`, `clip2md`, `clip2png`, `clip2rtf`, `md2html`, `html2md`, `md2pdf`, or `tableconvert` / `tablequery`, depending on the name used to invoke it. The design follows the same practical idea used by multicall programs such as BusyBox: one maintained core, many simple command names.
 
 No useful program should disappear on a beach of scattered grains. SumDoc ties those grains together so that the tools can be installed, documented, tested, shared, and improved as one project.
+
+## Mathematical formulae (0.3.2.9)
+
+`sumFormulae` is a reusable mathematical presentation engine in `sumdoc.sumFormulae`, also available as a multicall tool (`sumdoc sumFormulae`, `sumFormulae`, or `sumformulae`). Unicode is the default; ASCII and Braille are optional renderers. Convert between supported subsets of LaTeX, StarMath and Presentation MathML without symbolic simplification. Natural notation is supported as an input with limited conversion coverage.
+
+```sh
+sumFormulae 'e^(iπ)+1=0'
+sumdoc sumFormulae --input starmath '{sin x} over x'
+sumFormulae --convert latex --input starmath '{sin x} over x'
+```
+
+See [SUMFORMULAE.md](SUMFORMULAE.md) for installation, API, pipelines and limitations.
 
 ## Clipboard behaviour in 0.2.9
 

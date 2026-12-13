@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "sumdoc"
-version = "0.3.2.8"
+version = "0.3.2.9"
 description = "Small Unix-style document conversion tools in one multicall command."
 readme = "README.md"
 requires-python = ">=3.10"
@@ -34,6 +34,8 @@ dependencies = ["sumui>=0.1.0a22",
 
 [project.scripts]
 sumdoc = "sumdoc.cli:entry_point"
+sumformulae = "sumdoc.cli:entry_point"
+sumFormulae = "sumdoc.cli:entry_point"
 
 # Installed multicall launchers.  All of these dispatch through the same
 # SumDoc entry point; the invoked filename selects the tool.
@@ -95,6 +97,13 @@ help = [
 image = [
     "Pillow>=10",
 ]
+formulae = [
+    "matplotlib>=3.7",
+    "Pillow>=10",
+]
+formulae-symbolic = [
+    "sympy>=1.12",
+]
 pdf = [
     "pypdfium2>=4.0",
     "pdfminer.six>=20221105",
@@ -116,6 +125,8 @@ ocr = [
     "tabulate>=0.9",
 ]
 all = [
+    "matplotlib>=3.7",
+    "sympy>=1.12",
     "sumtui>=0.8.0a29",
     "Pillow>=10",
     "pypdfium2>=4.0",

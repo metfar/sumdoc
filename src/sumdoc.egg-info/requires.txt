@@ -5,6 +5,8 @@ markdownify>=0.11
 WeasyPrint>=60
 
 [all]
+matplotlib>=3.7
+sympy>=1.12
 sumtui>=0.8.0a29
 Pillow>=10
 pypdfium2>=4.0
@@ -21,6 +23,13 @@ tabulate>=0.9
 [dev]
 build>=1.2
 pytest>=8
+
+[formulae]
+matplotlib>=3.7
+Pillow>=10
+
+[formulae-symbolic]
+sympy>=1.12
 
 [fst]
 fstio>=0.1.1

@@ -3,6 +3,7 @@ COPYING
 LICENSE
 MANIFEST.in
 README.md
+SUMFORMULAE.md
 SUMTAB.md
 pyproject.toml
 setup.cfg
@@ -16,6 +17,7 @@ src/sumdoc/common.py
 src/sumdoc/helpdb.py
 src/sumdoc/helpview.py
 src/sumdoc/registry.py
+src/sumdoc/sumFormulae.py
 src/sumdoc/sumtab.py
 src/sumdoc.egg-info/PKG-INFO
 src/sumdoc.egg-info/SOURCES.txt
@@ -29,6 +31,7 @@ src/sumdoc/tools/__init__.py
 src/sumdoc/tools/ansiview.py
 src/sumdoc/tools/clipboard_tools.py
 src/sumdoc/tools/fontbitmap.py
+src/sumdoc/tools/formulae.py
 src/sumdoc/tools/helpconv.py
 src/sumdoc/tools/helpview.py
 src/sumdoc/tools/html2md.py
@@ -49,6 +52,7 @@ tests/test_cli.py
 tests/test_clipboard.py
 tests/test_converters.py
 tests/test_fontbitmap.py
+tests/test_formulae_integration.py
 tests/test_helpview.py
 tests/test_imagetext.py
 tests/test_lessans_integration.py
@@ -56,6 +60,7 @@ tests/test_lessrich.py
 tests/test_lessrich_pager.py
 tests/test_multicall.py
 tests/test_png2text.py
+tests/test_sumFormulae.py
 tests/test_sumtab.py
 tests/test_sumx_interchange.py
 tests/test_tablequery.py

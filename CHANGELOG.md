@@ -1,3 +1,11 @@
+## 0.3.2.9 — sumFormulae (2026-12-12)
+
+- Se incorpora el motor sumFormulae v0.5 en `sumdoc.sumFormulae` y se registra como herramienta multicall `sumformulae` / `sumFormulae`.
+- Unicode por defecto, ASCII y Braille opcionales; `--render` / `--mode`, `--input` y `--convert` conservados.
+- Entrada por stdin (`-`), salida por stdout o mediante las opciones globales de sumdoc (`-o`, `-d`, `--force`).
+- Extras opcionales `formulae` (Matplotlib/Pillow) y `formulae-symbolic` (SymPy); ninguna dependencia adicional obligatoria.
+- Se incorporan pruebas de regresión del motor y pruebas del adaptador multicall. No se modifica la gramática v0.5.
+
 ## 0.3.2.8 — lessans y lessrich interactivo (2026-11-22)
 
 - Se integra `lessans` como herramienta SUMDOC multicall, con lanzador propio y registro de enlaces simbólicos.

@@ -1,10 +1,22 @@
-# SumDoc 0.3.2.8
+# SumDoc 0.3.2.9
 
 SumDoc is a collection of small document-conversion tools joined into one Unix-style multicall program.
 
 A single executable can behave as `image2text`, `image2ansi`, `image2braille`, `text2image`, `png2webp`, `webp2png`, `pdf2png`, `pdf2txt`, `png2text`, `clipinfo`, `clipbesttype`, `clip2md`, `clip2png`, `clip2rtf`, `md2html`, `html2md`, `md2pdf`, or `tableconvert` / `tablequery`, depending on the name used to invoke it. The design follows the same practical idea used by multicall programs such as BusyBox: one maintained core, many simple command names.
 
 No useful program should disappear on a beach of scattered grains. SumDoc ties those grains together so that the tools can be installed, documented, tested, shared, and improved as one project.
+
+## Mathematical formulae (0.3.2.9)
+
+`sumFormulae` is a reusable mathematical presentation engine in `sumdoc.sumFormulae`, also available as a multicall tool (`sumdoc sumFormulae`, `sumFormulae`, or `sumformulae`). Unicode is the default; ASCII and Braille are optional renderers. Convert between supported subsets of LaTeX, StarMath and Presentation MathML without symbolic simplification. Natural notation is supported as an input with limited conversion coverage.
+
+```sh
+sumFormulae 'e^(iπ)+1=0'
+sumdoc sumFormulae --input starmath '{sin x} over x'
+sumFormulae --convert latex --input starmath '{sin x} over x'
+```
+
+See [SUMFORMULAE.md](SUMFORMULAE.md) for installation, API, pipelines and limitations.
 
 ## Clipboard behaviour in 0.2.9
 
